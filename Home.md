@@ -15,8 +15,8 @@ This allows to have better compatibility between backports without having to add
 | Armored Paws       | ✖      | ❌      | ❌      | ❌      | 〰      | 〰      |
 | Tricky Trails      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
 | Bundles of Bravery | ❌      | ❌      | ❌      | ❌      | ❌      | 〰      |
-| The Garden Awakens | ✖      | ❌      | ❌      | ✔      | ❌      | 〰      |
-| Spring to Life     | ✖      | ❌      | ❌      | ❌      | ❌      | ❌      |
+| The Garden Awakens | ✖      | ❌      | ❌      | ✔      | ✖     | 〰      |
+| Spring to Life     | ✖      | ❌      | ❌      | ✖      | ✖      | ❌      |
 | Summer Drop        | ❌      | ❌      | ❌      | ❌      | ❌      | ❌      |
 
 ✔ - Ported
