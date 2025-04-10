@@ -17,7 +17,7 @@ This allows to have better compatibility between backports without having to add
 | Bundles of Bravery | ❌      | ❌      | ❌      | ❌      | ❌      | 〰      |
 | The Garden Awakens | ✖      | ❌      | ❌      | ✔      | ✖     | 〰      |
 | Spring to Life     | ✖      | ❌      | ❌      | ✖      | ✖      | ❌      |
-| Summer Drop        | ❌      | ❌      | ❌      | ❌      | ❌      | ❌      |
+| Summer Drop        | ❌      | ❌      | ❌      | ✖      | ✖      | ❌      |
 
 ✔ - Ported
 ✖ - In Development
