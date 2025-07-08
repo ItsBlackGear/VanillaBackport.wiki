@@ -6,14 +6,14 @@ This allows to have better compatibility between backports without having to add
 
 ## Roadmap
 
-| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 |
+| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.5 |
 | ------------------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | Caves and Cliffs   | ✔      | 〰      | 〰      | 〰      | 〰      | 〰      |
 | The Wild Update    | ❌      | ✔      | 〰      | 〰      | 〰      | 〰      |
 | Trails and Tales   | ❌      | ❌      | ✖      | 〰      | 〰      | 〰      |
 | Bats and Pots      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
 | Armored Paws       | ✖      | ❌      | ❌      | ❌      | 〰      | 〰      |
-| Tricky Trails      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
+| Tricky Trials      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
 | Bundles of Bravery | ❌      | ❌      | ❌      | ❌      | ❌      | 〰      |
 | The Garden Awakens | ✖      | ❌      | ❌      | ✔      | ✔     | 〰      |
 | Spring to Life     | ✖      | ❌      | ❌      | ✖      | ✖      | ❌      |
