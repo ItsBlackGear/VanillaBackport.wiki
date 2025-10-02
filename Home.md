@@ -14,10 +14,12 @@ This allows to have better compatibility between backports without having to add
 | Bats and Pots      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
 | Armored Paws       | ✖      | ❌      | ❌      | ❌      | 〰      | 〰      |
 | Tricky Trials      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
-| Bundles of Bravery | ❌      | ❌      | ❌      | ❌      | ❌      | 〰      |
+| Bundles of Bravery | ❌      | ❌      | ❌      | ✖      | ✖      | 〰      |
 | The Garden Awakens | ✖      | ❌      | ❌      | ✔      | ✔     | 〰      |
 | Spring to Life     | ✖      | ❌      | ❌      | ✖      | ✖      | ❌      |
 | Chase the Skies    | ❌      | ❌      | ❌      | ✔      | ✔      | ❌      |
+| Copper Age         | ❌      | ❌      | ❌      | ❌      | ❌      | ❌      |
+| Mounts of Mayhem   | ❌      | ❌      | ❌      | ❌      | ❌      | ❌      |
 
 ✔ - Ported
 ✖ - In Development
