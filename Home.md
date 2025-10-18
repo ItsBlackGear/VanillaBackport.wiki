@@ -6,7 +6,7 @@ This allows to have better compatibility between backports without having to add
 
 ## Roadmap
 
-| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.5 |
+| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 |
 | ------------------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | Caves and Cliffs   | ✔      | 〰      | 〰      | 〰      | 〰      | 〰      |
 | The Wild Update    | ❌      | ✔      | 〰      | 〰      | 〰      | 〰      |
