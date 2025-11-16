@@ -21,67 +21,66 @@ This update brings features of not one, but multiple updates!
 - Armored Paws
 - Bats & Pots
 
-## FEATURES
-- World generation & ambience:
-    - added **leaf litter**:
-        - toggleable via config.
-        - generates in biomes that use the biome tag `#minecraft:spawns_leaf_litter`
-        - they generate under trees that use the block tag `#minecraft:allows_leaf_litter`
-        - sparse leaf litter patches generate on biomes that use the tag `#minecraft:spawns_leaf_litter_patches`
-    - added **wild flowers**:
-        - toggleable via config.
-        - generates in biomes that use the biome tag `#minecraft:spawns_wildflowers`
-        - noise-based wild flowers generate in biomes that use the biome tag `#minecraft:spawns_noise_based_wildflowers`
-    - added **bushes**:
-        - toggleable via config.
-        - generates in biomes that use the biome tag `#minecraft:spawns_bushes`
-    - added **firefly bushes**:
-        - toggleable via config.
-        - generates in biomes that use the biome tag `#minecraft:spawns_firefly_bushes`
-        - they may generate in land in biomes that use the biome tag `#minecraft:spawns_firefly_bushes_swamp`
-    - added **cactus flower**.
-    - added **short and tall dry grass**:
-        - toggleable via config.
-        - generates in biomes that use the biome tags `#minecraft:spawns_dry_grass` and `#minecraft:spawns_dry_grass_rarely`
-    - added **farm animal variants**.
-    - added **falling leaves**.
-    - added **fallen trees**:
-        - toggleable via config.
-        - generates in the biomes that use the following biome tags:
-            - `#minecraft:spawns_fallen_oak_trees`
-            - `#minecraft:spawns_fallen_birch_trees`
-            - `#minecraft:spawns_fallen_birch_trees_rarely`
-            - `#minecraft:spawns_fallen_super_birch_trees`
-            - `#minecraft:spawns_fallen_jungle_trees`
-            - `#minecraft:spawns_fallen_spruce_trees`
-            - `#minecraft:spawns_fallen_spruce_trees_rarely`
-    - added desert ambient sounds:
-        - Dead Bushes, Dry Grass, Sand and Red Sand now have a chance to play ambient sounds.
-    - updated lodestone recipe.
-    - updated Bundle UI and controls.
-        - toggleable via config.
-        - bundles now change their model depending on whether you are using legacy or modern bundles.
-    - added **dyable bundles**.
-    - reworked creative tabs
-    - added support to conventional tags (`Forge` / `Fabric` / `Create`).
-    - added background music by **Amos Roddy**:
-        - *"Below and Above"*
-        - *"Broken Clocks"*
-        - *"Fireflies"*
-        - *"Lilypad"*
-        - *"O's Piano"*
-    - sheep now have color priorities based on their spawning biome.
-    - updated camel spawning:
-        - toggleable via config.
-        - they can generate in biomes that use the biome tag `#minecraft:spawns_camels`
-    - added **wolf variants**
-    - added **armadillos**
-        - toggleable via config.
-        - they spawn in biomes that use the biome tag `#minecraft:spawns_armadillos`
-        - spiders are now scared of armadillos.
-    - decorative pots can now store items. (thanks to **Echo2Craft**)
+## Features
+- added **leaf litter**:
+    - toggleable via config.
+    - generates in biomes that use the biome tag `#minecraft:spawns_leaf_litter`
+    - they generate under trees that use the block tag `#minecraft:allows_leaf_litter`
+    - sparse leaf litter patches generate on biomes that use the tag `#minecraft:spawns_leaf_litter_patches`
+- added **wild flowers**:
+    - toggleable via config.
+    - generates in biomes that use the biome tag `#minecraft:spawns_wildflowers`
+    - noise-based wild flowers generate in biomes that use the biome tag `#minecraft:spawns_noise_based_wildflowers`
+- added **bushes**:
+    - toggleable via config.
+    - generates in biomes that use the biome tag `#minecraft:spawns_bushes`
+- added **firefly bushes**:
+    - toggleable via config.
+    - generates in biomes that use the biome tag `#minecraft:spawns_firefly_bushes`
+    - they may generate in land in biomes that use the biome tag `#minecraft:spawns_firefly_bushes_swamp`
+- added **cactus flower**.
+- added **short and tall dry grass**:
+    - toggleable via config.
+    - generates in biomes that use the biome tags `#minecraft:spawns_dry_grass` and `#minecraft:spawns_dry_grass_rarely`
+- added **farm animal variants**.
+- added **falling leaves**.
+- added **fallen trees**:
+    - toggleable via config.
+    - generates in the biomes that use the following biome tags:
+        - `#minecraft:spawns_fallen_oak_trees`
+        - `#minecraft:spawns_fallen_birch_trees`
+        - `#minecraft:spawns_fallen_birch_trees_rarely`
+        - `#minecraft:spawns_fallen_super_birch_trees`
+        - `#minecraft:spawns_fallen_jungle_trees`
+        - `#minecraft:spawns_fallen_spruce_trees`
+        - `#minecraft:spawns_fallen_spruce_trees_rarely`
+- added desert ambient sounds:
+    - Dead Bushes, Dry Grass, Sand and Red Sand now have a chance to play ambient sounds.
+- updated lodestone recipe.
+- updated Bundle UI and controls.
+    - toggleable via config.
+    - bundles now change their model depending on whether you are using legacy or modern bundles.
+- added **dyable bundles**.
+- reworked creative tabs
+- added support to conventional tags (`Forge` / `Fabric` / `Create`).
+- added background music by **Amos Roddy**:
+    - *"Below and Above"*
+    - *"Broken Clocks"*
+    - *"Fireflies"*
+    - *"Lilypad"*
+    - *"O's Piano"*
+- sheep now have color priorities based on their spawning biome.
+- updated camel spawning:
+    - toggleable via config.
+    - they can generate in biomes that use the biome tag `#minecraft:spawns_camels`
+- added **wolf variants**
+- added **armadillos**
+    - toggleable via config.
+    - they spawn in biomes that use the biome tag `#minecraft:spawns_armadillos`
+    - spiders are now scared of armadillos.
+- decorative pots can now store items. (thanks to **Echo2Craft**)
 
-## CHANGES
+## Changes
 - namespace update
 - creative tab rework
 - updated configs:
@@ -97,7 +96,7 @@ This update brings features of not one, but multiple updates!
 - eyeblossoms and firefly bushes are now emissive by default.
 
 
-## BUGFIXES
+## Bugfixes
 - Happy ghasts no longer consume saddles.
 - Creakings no longer die from colliding with players for too long.
 - Creakings wouldn't play their attack sound.
@@ -106,7 +105,7 @@ This update brings features of not one, but multiple updates!
 - Configs were not properly generating.
 
 
-## NAMESPACE UPDATE
+## Namespace Update
 - migrated all features from `vanillabackport` namespace to `minecraft`.
     - Allows safe port-forwarding to vanilla versions and the usage of resourcepacks
 - features data conversion:
@@ -115,13 +114,13 @@ This update brings features of not one, but multiple updates!
     - includes support for `Every Compat` features
 
 
-## CREATIVE TAB REWORK (BUNDLED TABS)
+## Bundled Tabs
 - merged previous tab from vanilla backport onto a single creative tab.
 - added a vertical menu to switch between contents of versions.
 - titles are fully translatable.
 
 
-## FALLING LEAVES
+## Falling Leaves
 - fully client sided and configurable.
     - toggleable via config.
     - can modify their frequency via config.
@@ -145,7 +144,7 @@ This update brings features of not one, but multiple updates!
         - **priority** (optional): highest priority override wins (default: `0`).
 
 
-## FARM ANIMAL VARIANTS
+## Farm Animal Variants
 - toggleable via config.
 - provided new variants for cows, pigs and chickens:
     - `temperate` (default)
@@ -190,7 +189,8 @@ This update brings features of not one, but multiple updates!
                     - requires `range` array with `min` and `max` values.
     - for more context, check minecraft official documentation.
 
-## WOLF SOUND VARIANTS
+
+## Wolf Sound Variants
 - toggleable via config.
 - provided new variants for wolf personalities:
     - `classic` (default)
@@ -217,7 +217,8 @@ This update brings features of not one, but multiple updates!
     - each field represents the sound id to be used for that specific action.
     - for more context, check minecraft official documentation.
 
-## WOLF VARIANTS
+
+## Wolf Variants
 - toggleable via config.
 - provided new variants for wolves:
     - `pale` (default)
@@ -275,27 +276,6 @@ This update brings features of not one, but multiple updates!
                 - **moon_brightness**: takes a range of moon brightness values to check if the mob is spawning during that moon phase.
                     - requires `range` array with `min` and `max` values.
     - for more context, check minecraft official documentation.
-
-<!-- Divider -->
-<p style="text-align:center; margin: 12px 0 0;">
-  <img src="https://i.imgur.com/6H8YGoX.png" alt="Divider">
-</p>
-
-<!-- Disclaimer -->
-<h2 style="margin: 12px 0 0;">
-  <strong>⚠️ Disclaimer</strong>
-</h2>
-
-<div style="text-align:justify; margin: 4px 0 10px;">
-  This mod is in no way affiliated with or endorsed by Mojang, Microsoft, or any of their subsidiaries. <br>   
-  Minecraft is a trademark of Mojang Studios. All related assets, including textures, names, and game content, are the property of Mojang Studios and Microsoft.
-</div>
-
-<br>
-
-<p style="text-align:justify; margin: 4px 0 10px;">
-  No commercial use is intended or permitted.
-</p>
 
 <!-- Divider -->
 <p style="text-align:center; margin: 12px 0 0;">
