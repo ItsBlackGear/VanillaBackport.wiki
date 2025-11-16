@@ -6,20 +6,20 @@ This allows to have better compatibility between backports without having to add
 
 ## Roadmap
 
-| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 | 1.21.4 |
-| ------------------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| Caves and Cliffs   | ✔      | 〰      | 〰      | 〰      | 〰      | 〰      |
-| The Wild Update    | ❌      | ✔      | 〰      | 〰      | 〰      | 〰      |
-| Trails and Tales   | ❌      | ❌      | ✖      | 〰      | 〰      | 〰      |
-| Bats and Pots      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
-| Armored Paws       | ✖      | ❌      | ❌      | ❌      | 〰      | 〰      |
-| Tricky Trials      | ❌      | ❌      | ❌      | ❌      | 〰      | 〰      |
-| Bundles of Bravery | ❌      | ❌      | ❌      | ✖      | ✖      | 〰      |
-| The Garden Awakens | ✖      | ❌      | ❌      | ✔      | ✔     | 〰      |
-| Spring to Life     | ✖      | ❌      | ❌      | ✖      | ✖      | ❌      |
-| Chase the Skies    | ❌      | ❌      | ❌      | ✔      | ✔      | ❌      |
-| Copper Age         | ❌      | ❌      | ❌      | ❌      | ❌      | ❌      |
-| Mounts of Mayhem   | ❌      | ❌      | ❌      | ❌      | ❌      | ❌      |
+| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 |
+| ------------------ | ------ | ------ | ------ | ------ | ------ |
+| Caves and Cliffs   | ✔      | 〰      | 〰      | 〰      | 〰      |
+| The Wild Update    | ❌      | ✔      | 〰      | 〰      | 〰      |
+| Trails and Tales   | ❌      | ❌      | ❌      | 〰      | 〰      |
+| Bats and Pots      | ❌      | ❌      | ❌      | ✔      | 〰      |
+| Armored Paws       | ❌      | ❌      | ❌      | ✔      | 〰      |
+| Tricky Trials      | ❌      | ❌      | ❌      | ✖      | 〰      |
+| Bundles of Bravery | ❌      | ❌      | ❌      | ✔      | ✔      |
+| The Garden Awakens | ❌      | ❌      | ❌      | ✔      | ✔     |
+| Spring to Life     | ❌      | ❌      | ❌      | ✔      | ✔      |
+| Chase the Skies    | ❌      | ❌      | ❌      | ✔      | ✔      |
+| Copper Age         | ❌      | ❌      | ❌      | ✖      | ✖      |
+| Mounts of Mayhem   | ❌      | ❌      | ❌      | ✖      | ✖      |
 
 ✔ - Ported
 ✖ - In Development
