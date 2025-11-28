@@ -27,3 +27,11 @@ This allows to have better compatibility between backports without having to add
 ✖ - In Development
 ❌ - Yet to be Ported
 〰 - Not Planned
+
+Latest Updates  
+
+| | |
+| --- | --- |
+| ![](https://assets.originrealms.com/cdn-cgi/image/format=webp,quality=90,width=1200,height=675,fit=cover/2025/09/onboarding_blog.jpg) | ![](https://assets.originrealms.com/cdn-cgi/image/format=webp,quality=90,width=1200,height=675,fit=cover/2025/08/fishing_blog-unfinished-2.jpg) |
+| **1.20.0 – Onboarding Update**<br>**Update** — *Sept 23rd, 2025*<br>Onboarding has officially landed on Origin Realms! This update has been rolling out in stages, but today we're dropping the biggest part yet. With most of our core features overhauled... | **1.19.0 – Goals & Gills**<br>**Event** — *Aug 2nd, 2025*<br>Summer has arrived on Origin Realms, and this year's update is our biggest yet! We're so excited to finally share everything we've been working on. From the new badge system to... |
+
