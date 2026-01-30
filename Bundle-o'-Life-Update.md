@@ -243,7 +243,7 @@ This update brings features of not one, but multiple updates!
 - disabled by default when using `backported wolves` (for safer compatibility).
 - data-driven:
     - resource packs can add more variants via JSON files under `data/<your-id>/wolf_variant/`
-    - example: **data/minecraft/chicken_variant/cold.json**
+    - example: **data/minecraft/wolf_variant/ashen.json**
     - ```json
       {
         "assets": {
