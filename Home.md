@@ -8,22 +8,23 @@ This allows to have better compatibility between backports without having to add
 
 ## Roadmap
 
-| Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 |
-| ------------------ | ------ | ------ | ------ | ------ | ------ |
-| Caves and Cliffs - Part I | ✔      | 〰      | 〰      | 〰      | 〰      |
-| Caves and Cliffs - Part II | ✖      | 〰      | 〰      | 〰      | 〰      |
-| The Wild Update    | ❌      | ✔      | 〰      | 〰      | 〰      |
-| Trails and Tales   | ❌      | ❌      | ❌      | 〰      | 〰      |
-| Bats and Pots      | ❌      | ❌      | ❌      | ✔      | 〰      |
-| Armored Paws       | ❌      | ❌      | ❌      | ✔      | 〰      |
-| Tricky Trials      | ❌      | ❌      | ❌      | ✖      | 〰      |
-| Bundles of Bravery | ❌      | ❌      | ❌      | ✔      | ✔      |
-| The Garden Awakens | ❌      | ❌      | ❌      | ✔      | ✔      |
-| Spring to Life     | ❌      | ❌      | ❌      | ✔      | ✔      |
-| Chase the Skies    | ❌      | ❌      | ❌      | ✔      | ✔      |
-| Copper Age         | ❌      | ❌      | ❌      | ✖      | ✖      |
-| Mounts of Mayhem   | ❌      | ❌      | ❌      | ✖      | ✖      |
-| Tiny Takeover      | ❌      | ❌      | ❌      | ✖      | ✖      |
+| Version | Update             | 1.16.5 | 1.18.2 | 1.19.2 | 1.20.1 | 1.21.1 |
+| ------- | ------------------ | ------ | ------ | ------ | ------ | ------ |
+| 1.17 | Caves and Cliffs - Part I | ✔      | 〰      | 〰      | 〰      | 〰      |
+| 1.18 | Caves and Cliffs - Part II | ✖      | 〰      | 〰      | 〰      | 〰      |
+| 1.19 | The Wild Update    | ❌      | ✔      | 〰      | 〰      | 〰      |
+| 1.20 | Trails and Tales   | ❌      | ❌      | ❌      | 〰      | 〰      |
+| 1.20.3 | Bats and Pots      | ❌      | ❌      | ❌      | ✔      | 〰      |
+| 1.20.5 | Armored Paws       | ❌      | ❌      | ❌      | ✔      | 〰      |
+| 1.21 | Tricky Trials      | ❌      | ❌      | ❌      | ✖      | 〰      |
+| 1.21.2 | Bundles of Bravery | ❌      | ❌      | ❌      | ✔      | ✔      |
+| 1.21.4 | The Garden Awakens | ❌      | ❌      | ❌      | ✔      | ✔      |
+| 1.21.5 | Spring to Life     | ❌      | ❌      | ❌      | ✔      | ✔      |
+| 1.21.6 | Chase the Skies    | ❌      | ❌      | ❌      | ✔      | ✔      |
+| 1.21.9 | Copper Age         | ❌      | ❌      | ❌      | ✖      | ✖      |
+| 1.21.11 | Mounts of Mayhem   | ❌      | ❌      | ❌      | ✖      | ✖      |
+| 26.1 | Tiny Takeover      | ❌      | ❌      | ❌      | ✖      | ✖      |
+| 26.2 | Chaos Cubed        | ❌      | ❌      | ❌      | ❌      | ❌      |
 
 ✔ - Ported
 ✖ - In Development
